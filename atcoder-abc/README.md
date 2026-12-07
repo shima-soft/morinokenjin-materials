@@ -39,5 +39,6 @@ AtCoder Beginner Contest の A〜C 問題を、初学者向けに Python で解�
 | [ABC487 A - Inch](https://atcoder.jp/contests/abc487/tasks/abc487_a) | [動画](https://youtu.be/1ZCiEJnVpqU) | [abc487_a](abc487_a/) |
 | [ABC487 B - D/vided by 2](https://atcoder.jp/contests/abc487/tasks/abc487_b) | [動画](https://youtu.be/I2EYx46B0H4) | [abc487_b](abc487_b/) |
 | [ABC487 C - Melonpan](https://atcoder.jp/contests/abc487/tasks/abc487_c) | [動画](https://youtu.be/kHqR1FQJgt4) | [abc487_c](abc487_c/) |
+| [ABC487 D - Two stamps](https://atcoder.jp/contests/abc487/tasks/abc487_d) | [動画](https://youtu.be/D1je5KbNq8s) | [abc487_d](abc487_d/) |
 
 コードは入出力例で動作を確認したものです。コンテスト終了後に公開しています。
