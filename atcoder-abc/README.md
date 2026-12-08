@@ -41,5 +41,6 @@ AtCoder Beginner Contest の A〜C 問題を、初学者向けに Python で解�
 | [ABC487 C - Melonpan](https://atcoder.jp/contests/abc487/tasks/abc487_c) | [動画](https://youtu.be/kHqR1FQJgt4) | [abc487_c](abc487_c/) |
 | [ABC487 D - Two stamps](https://atcoder.jp/contests/abc487/tasks/abc487_d) | [動画](https://youtu.be/D1je5KbNq8s) | [abc487_d](abc487_d/) |
 | [ABC487 E - D//v//sible](https://atcoder.jp/contests/abc487/tasks/abc487_e) | [動画](https://youtu.be/sowI0LhWWvM) | [abc487_e](abc487_e/) |
+| [ABC487 F - Uninchet](https://atcoder.jp/contests/abc487/tasks/abc487_f) | [動画](https://youtu.be/I46hiBiVJlg) | [abc487_f](abc487_f/) |
 
 コードは入出力例で動作を確認したものです。コンテスト終了後に公開しています。
