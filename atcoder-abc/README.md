@@ -5,6 +5,9 @@ AtCoder Beginner Contest の A〜C 問題を、初学者向けに Python で解�
 | 問題 | 動画 | 資料 |
 |---|---|---|
 | [ABC085 C - Otoshidama](https://atcoder.jp/contests/abc085/tasks/abc085_c) | [動画](https://youtu.be/fRvTOdetTbk) | [abc085_c](abc085_c/) |
+| [ABC088 B - Card Game for Two](https://atcoder.jp/contests/abc088/tasks/abc088_b) | [動画](https://youtu.be/OECOzUshDUQ) | [abc088_b](abc088_b/) |
+| [ABC122 C - GeT AC](https://atcoder.jp/contests/abc122/tasks/abc122_c) | [動画](https://youtu.be/bdtRxOzGAUM) | [abc122_c](abc122_c/) |
+| [ABC155 C - Poll](https://atcoder.jp/contests/abc155/tasks/abc155_c) | [動画](https://youtu.be/M163ixzM8no) | [abc155_c](abc155_c/) |
 | [ABC476 A - Appender](https://atcoder.jp/contests/abc476/tasks/abc476_a) | [動画](https://youtu.be/pyCRFImHzDI) | [abc476_a](abc476_a/) |
 | [ABC476 B - Wild Card](https://atcoder.jp/contests/abc476/tasks/abc476_b) | [動画](https://youtu.be/OkRjzNX7eZ0) | [abc476_b](abc476_b/) |
 | [ABC476 C - Third Largest Number](https://atcoder.jp/contests/abc476/tasks/abc476_c) | [動画](https://youtu.be/Cp_tU84LMps) | [abc476_c](abc476_c/) |
