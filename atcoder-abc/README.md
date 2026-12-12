@@ -18,6 +18,9 @@ AtCoder Beginner Contest の A〜C 問題を、初学者向けに Python で解�
 | [ABC478 B - Topping](https://atcoder.jp/contests/abc478/tasks/abc478_b) | [動画](https://youtu.be/YcxuY7cuqQk) | [abc478_b](abc478_b/) |
 | [ABC478 C - Sort Subarray](https://atcoder.jp/contests/abc478/tasks/abc478_c) | [動画](https://youtu.be/9g1gEZztWsE) | [abc478_c](abc478_c/) |
 | [ABC478 D - Range Set Insertion Query](https://atcoder.jp/contests/abc478/tasks/abc478_d) | [動画](https://youtu.be/fO0nQAbCBrQ) | [abc478_d](abc478_d/) |
+| [ABC479 A - Odd Index Sum](https://atcoder.jp/contests/abc479/tasks/abc479_a) | [動画](https://youtu.be/FNmOzMf0uvs) | [abc479_a](abc479_a/) |
+| [ABC479 B - Longest Rainy Streak](https://atcoder.jp/contests/abc479/tasks/abc479_b) | [動画](https://youtu.be/O2f0VfwgUHc) | [abc479_b](abc479_b/) |
+| [ABC479 C - Bento Packing](https://atcoder.jp/contests/abc479/tasks/abc479_c) | [動画](https://youtu.be/4OclTdjs-6U) | [abc479_c](abc479_c/) |
 | [ABC480 A - ADjacent](https://atcoder.jp/contests/abc480/tasks/abc480_a) | [動画](https://youtu.be/_RmG27FLcLM) | [abc480_a](abc480_a/) |
 | [ABC480 B - Invalid Vote](https://atcoder.jp/contests/abc480/tasks/abc480_b) | [動画](https://youtu.be/TEOft1MNP7g) | [abc480_b](abc480_b/) |
 | [ABC480 C - Self-Stopping Shower](https://atcoder.jp/contests/abc480/tasks/abc480_c) | [動画](https://youtu.be/98vXLrNyW3A) | [abc480_c](abc480_c/) |
