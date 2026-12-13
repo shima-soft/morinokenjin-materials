@@ -50,5 +50,6 @@ AtCoder Beginner Contest の A〜C 問題を、初学者向けに Python で解�
 | [ABC487 E - D//v//sible](https://atcoder.jp/contests/abc487/tasks/abc487_e) | [動画](https://youtu.be/sowI0LhWWvM) | [abc487_e](abc487_e/) |
 | [ABC487 F - Uninchet](https://atcoder.jp/contests/abc487/tasks/abc487_f) | [動画](https://youtu.be/I46hiBiVJlg) | [abc487_f](abc487_f/) |
 | [ABC488 A - AB](https://atcoder.jp/contests/abc488/tasks/abc488_a) | [動画](https://youtu.be/qWVRVwXdPNY) | [abc488_a](abc488_a/) |
+| [ABC488 C - Swap to Gather 2](https://atcoder.jp/contests/abc488/tasks/abc488_c) | [動画](https://youtu.be/JGOCmlLOMVE) | [abc488_c](abc488_c/) |
 
 コードは入出力例で動作を確認したものです。コンテスト終了後に公開しています。
