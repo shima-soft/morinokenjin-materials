@@ -54,5 +54,6 @@ AtCoder Beginner Contest の A〜C 問題を、初学者向けに Python で解�
 | [ABC488 C - Swap to Gather 2](https://atcoder.jp/contests/abc488/tasks/abc488_c) | [動画](https://youtu.be/JGOCmlLOMVE) | [abc488_c](abc488_c/) |
 | [ABC488 D - Moving Rooms](https://atcoder.jp/contests/abc488/tasks/abc488_d) | [動画](https://youtu.be/zLKOryA7ztI) | [abc488_d](abc488_d/) |
 | [ABC488 E - High Average Segments](https://atcoder.jp/contests/abc488/tasks/abc488_e) | [動画](https://youtu.be/-TU_xnR1Xno) | [abc488_e](abc488_e/) |
+| [ABC488 F - Visible Numbers](https://atcoder.jp/contests/abc488/tasks/abc488_f) | [動画](https://youtu.be/40Bl0QM2d9I) | [abc488_f](abc488_f/) |
 
 コードは入出力例で動作を確認したものです。コンテスト終了後に公開しています。
