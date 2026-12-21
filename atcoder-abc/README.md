@@ -60,5 +60,6 @@ AtCoder Beginner Contest の A〜C 問題を、初学者向けに Python で解�
 | [ABC489 C - Meeting Room Reservation](https://atcoder.jp/contests/abc489/tasks/abc489_c) | [動画](https://youtu.be/PWuefiigLQM) | [abc489_c](abc489_c/) |
 | [ABC489 D - Christmas Wish Exchange](https://atcoder.jp/contests/abc489/tasks/abc489_d) | [動画](https://youtu.be/RPaeVGXzr48) | [abc489_d](abc489_d/) |
 | [ABC489 E - Two Santas](https://atcoder.jp/contests/abc489/tasks/abc489_e) | [動画](https://youtu.be/nHr6kcB-34w) | [abc489_e](abc489_e/) |
+| [ABC489 F - Koch Curve](https://atcoder.jp/contests/abc489/tasks/abc489_f) | [動画](https://youtu.be/xtH6HoSfji0) | [abc489_f](abc489_f/) |
 
 コードは入出力例で動作を確認したものです。コンテスト終了後に公開しています。
