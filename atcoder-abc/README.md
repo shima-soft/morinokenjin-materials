@@ -64,5 +64,6 @@ AtCoder Beginner Contest の A〜C 問題を、初学者向けに Python で解�
 | [ABC490 A - Checkout for Merchandise](https://atcoder.jp/contests/abc490/tasks/abc490_a) | [動画](https://youtu.be/xn4V90Y8MtI) | [abc490_a](abc490_a/) |
 | [ABC490 B - Ring of Can Badges](https://atcoder.jp/contests/abc490/tasks/abc490_b) | [動画](https://youtu.be/9owH-a1Sm48) | [abc490_b](abc490_b/) |
 | [ABC490 C - Belt's Can Badge](https://atcoder.jp/contests/abc490/tasks/abc490_c) | [動画](https://youtu.be/RBxGV09O56U) | [abc490_c](abc490_c/) |
+| [ABC490 D - Colored Passage Seals](https://atcoder.jp/contests/abc490/tasks/abc490_d) | [動画](https://youtu.be/cROBdTuh8SQ) | [abc490_d](abc490_d/) |
 
 コードは入出力例で動作を確認したものです。コンテスト終了後に公開しています。
